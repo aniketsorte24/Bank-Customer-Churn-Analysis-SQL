@@ -1,4 +1,4 @@
--- Part 2: Ad Hoc Analysis Queries
+-- Ad Hoc Analysis Queries
 
 -- Scenario 1: Management wants to understand churn performance
 
