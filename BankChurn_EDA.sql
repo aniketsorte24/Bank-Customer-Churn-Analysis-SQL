@@ -1,4 +1,4 @@
--- Part 1: Exploratory Data Analysis (EDA)
+-- Exploratory Data Analysis (EDA)
 
 -- 1. Data understanding and exploration
 
