@@ -44,7 +44,6 @@ The dataset contains information about 10,000 bank customers with 13 columns.
 
 - **SQL (MySQL):** Data exploration, data quality checks, EDA, customer segmentation, and ad hoc analysis.
 - **MySQL Workbench:** SQL query development and execution.
-- **Microsoft Power BI:** Business intelligence and visualization (for the dashboard component).
 
 ## 🔍 Analysis Performed
 
@@ -176,27 +175,6 @@ Based on the analytical findings, the following actions could help the bank impr
 - Percentage and Churn Rate Calculations
 - Business Question Solving
 - Analytical Thinking and Insight Generation
-
-## 📁 Project Structure
-
-```text
-Bank-Customer-Churn-Analysis/
-│
-├── Data/
-│   └── Bank_Churn.csv
-│
-├── SQL/
-│   ├── 01_Data_Exploration.sql
-│   ├── 02_Data_Quality_Checks.sql
-│   ├── 03_Exploratory_Data_Analysis.sql
-│   ├── 04_Ad_Hoc_Analysis.sql
-│   └── 05_Business_Insights.sql
-│
-├── PowerBI/
-│   └── Bank_Churn_Dashboard.pbix
-│
-└── README.md
-```
 
 ## ⚠️ Project Limitations
 
